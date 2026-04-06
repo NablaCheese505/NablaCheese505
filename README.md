@@ -51,30 +51,16 @@
 ![Audacity](https://img.shields.io/badge/Audacity-0000CC?style=for-the-badge&logo=audacity&logoColor=white)
 
 ---
-### 🏆 Featured Projects
-<div align="center">
-  <a href="https://github.com/NablaCheese505/SNAKE-PIC18F4550-MAX7219">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=NablaCheese505&repo=SNAKE-PIC18F4550-MAX7219&theme=onedark" alt="Snake PIC" />
-  </a>
-  <a href="https://github.com/NablaCheese505/CheeseXP-Bot">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=NablaCheese505&repo=CheeseXP-Bot&theme=onedark" alt="CheeseXP" />
-  </a>
-</div>
-
----
 ### 📊 GitHub Stats
 
 <div align="center">
-  ![Visitas](https://komarev.com/ghpvc/?username=NablaCheese505&label=Profile%20Views&color=00A0A0&style=for-the-badge)
+  <img src="https://komarev.com/ghpvc/?username=NablaCheese505&label=Profile%20Views&color=00A0A0&style=for-the-badge" alt="Visitas" />
   <br/>
   <br/>
-  <img src="https://github-readme-stats.vercel.app/api?username=NablaCheese505&show_icons=true&theme=onedark&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=NablaCheese505&theme=onedark&hide_border=true&bg_color=282c34&color=00A0A0&line=00A0A0&point=FFFFFF" alt="Activity Graph" />
   <br/>
   <br/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=NablaCheese505&theme=onedark&hide_border=true" alt="GitHub Streak" />
-  <br/>
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NablaCheese505&layout=compact&theme=onedark&hide_border=true" alt="Top Languages" />
 </div>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=00A0A0&height=120&section=footer" alt="footer"/>
