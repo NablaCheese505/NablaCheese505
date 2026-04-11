@@ -7,7 +7,7 @@
 ![banner.png](banner.png)
 
 > "Do not go gentle into that good night."
-
+- ¡Hola! Soy Martín Farid Carrasco Gómez, estudiante de Ingeniería Mecatrónica en la BUAP (Puebla, México).
 - 🔭 **Currently working on:** [CheeseXP](https://cheesexp.duckdns.org/), an open-source Discord leveling bot with an integrated web dashboard.
 - ⚙️ **Beyond the code:** I have a strong background in mechatronics, including control theory, embedded systems (PIC/Arduino), pneumatic/hydraulic simulation, and CAD/CAM design.
 - 📫 **How to reach me:** <a href="mailto:martinfaridcarrascogomez@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a> <a href="https://discord.com/users/374004303293317121"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
